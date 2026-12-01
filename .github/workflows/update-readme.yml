@@ -1,8 +1,9 @@
 name: Update profile README with latest blog posts
 
+# Started every 6 hours (at :23) by a Cloudflare Worker calling
+# workflow_dispatch; GitHub's own schedule was running hours late and
+# dropping runs.
 on:
-  schedule:
-    - cron: '23 */6 * * *'  # every 6 hours, off the top of the hour
   workflow_dispatch:
 
 jobs:
