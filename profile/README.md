@@ -37,11 +37,11 @@ Archived: [Polyphon](https://coreydaley.dev/projects/polyphon/) (multi-model AI 
 ## Latest from the blog
 
 <!-- BLOG-POST-LIST:START -->
+- [How I&#39;d use an AI agent to work out what you want from a job](https://coreydaley.dev/posts/2026/12/know-what-you-want-before-a-job-search/)
 - [Claude&#39;s desktop scheduled tasks need my Mac awake, so I sorted mine](https://coreydaley.dev/posts/2026/12/claude-desktop-scheduled-tasks-reminders/)
 - [GitHub Actions cron ran up to 12 hours late, so I moved it](https://coreydaley.dev/posts/2026/12/github-actions-cron-late-cloudflare-worker/)
 - [Free to use, $15 to get in](https://coreydaley.dev/posts/2026/11/app-directory-queues/)
 - [My blog posts now share themselves to Bluesky and LinkedIn](https://coreydaley.dev/posts/2026/11/share-blog-posts-bluesky-linkedin-github-actions/)
-- [An encrypted git repo where even GitHub can&#39;t read the file names](https://coreydaley.dev/posts/2026/11/encrypted-git-repo-gcrypt/)
 <!-- BLOG-POST-LIST:END -->
 
 **Stack:** Go · Python · Swift · Kubernetes · OpenShift · Containers · Claude Code
